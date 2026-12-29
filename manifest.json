@@ -1,18 +1,19 @@
 {
-  "name": "Ducklin Dash",
+  "background_color": "#3eb6ff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "sartwx11.github",
+  "orientation": "portrait",
+  "scope": "/ducklindash/",
   "short_name": "DucklinDash",
   "start_url": "/ducklindash/",
-  "scope": "/ducklindash/",
-  "display": "fullscreen",
-  "background_color": "#000000",
-  "theme_color": "#000000",
-  "orientation": "portrait",
-  "icons": [
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+  "theme_color": "#edda59",
+  "id": "/ducklindash/",
+  "description": "Duck on gocart",
+  "lang": "en",
+  "prefer_related_applications": false,
+  "categories": [
+    "entertainment",
+    "games"
   ]
 }
